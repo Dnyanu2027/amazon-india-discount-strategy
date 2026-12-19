@@ -2,7 +2,8 @@
 
 > **Business question:** A category manager must cut the discount budget without losing sales. Where is the discount too deep, and what should the cap be for each category?
 
-![Dashboard](<img width="1323" height="727" alt="Screenshot 2026-12-08 200456" src="https://github.com/user-attachments/assets/83613fcb-1df2-4ea2-ba8a-cecc7bed0bef" />)
+<img width="1312" height="753" alt="image" src="https://github.com/user-attachments/assets/9b5e2b81-0b8a-490d-9a4b-fe0a2c7498d5" />
+
 
 ---
 
