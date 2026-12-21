@@ -2,7 +2,8 @@
 
 > **Business question:** A category manager must cut the discount budget without losing sales. Where is the discount too deep, and what should the cap be for each category?
 
-<img width="1312" height="753" alt="image" src="https://github.com/user-attachments/assets/9b5e2b81-0b8a-490d-9a4b-fe0a2c7498d5" />
+<img width="1255" height="710" alt="Screenshot 2026-12-21 122003" src="https://github.com/user-attachments/assets/6d428e0b-7ff7-4ac3-a15d-cfb37fe61c30" />
+
 
 
 ---
@@ -50,7 +51,7 @@ This project analyses **1,348 Amazon India products** (after cleaning) to find t
 3. **Demand proxy:** `rating_count` is used because it is the only demand-like column. **Median** is used instead of mean because a few products have very large rating counts (60-80% band: mean 22,257 vs median 4,270).
 4. **Ceiling rule:** for each of the 3 large categories, the ceiling is the highest discount band that still keeps at least **60% of peak demand**. Bands with fewer than 20 products are ignored.
 5. **Over-discounted flag:** discount above 60% **and** rating count below the category median **and** rating below 4.0.
-6. **Dashboard:** KPI cards, median discount by category, median demand by discount band, ceiling table, discount vs rating scatter and over-discounted product list, with a category slicer.
+6. **Dashboard:** KPI cards, current discount vs recommended ceiling, demand by discount band, potential saving by category and the top 15 over-discounted products, with a category slicer.
 
 ---
 
@@ -69,17 +70,11 @@ This project analyses **1,348 Amazon India products** (after cleaning) to find t
 ## Repository Structure
 
 ```
-├── Pricing_Strategy.ipynb          # Full analysis
+├── Pricing_Strategy.ipynb              # Full analysis
 ├── Data/
-│   └── amazon.csv                  # Raw data (source below)
-├── outputs/
-│   ├── amazon_cleaned.csv          # Cleaned dataset
-│   ├── over_discounted_products.csv
-│   └── discount_ceilings.csv
+│   └── amazon.csv                      # Raw data (source below)
 ├── dashboard/
-│   └── Amazon_Discount_Strategy.pbix      # Power BI file
-├── images/
-│   └── dashboard.png
+│   └── Amazon_Discount_Strategy.pbix   # Power BI file
 └── README.md
 ```
 
@@ -92,6 +87,7 @@ pip install pandas numpy matplotlib seaborn jupyter
 jupyter notebook Pricing_Strategy.ipynb
 ```
 
+The notebook reads the data from `Data/amazon.csv`.
 
 ## Tools
 
@@ -103,4 +99,4 @@ Amazon Sales Dataset (Kaggle), 1,465 raw rows covering product prices, discounts
 
 ## Author
 
-**[Dnyaneshwari Madake]** · [LinkedIn](www.linkedin.com/in/dnyaneshwari-madake) · 
+**Dnyaneshwari Madake** · [LinkedIn](https://www.linkedin.com/in/dnyaneshwari-madake)
